@@ -1,0 +1,14 @@
+Walkthrough
+ * Backend:
+      1. npm i lerna -g
+      2. mkdir djnago-proxy-monorepo
+      3. cd xkcd-proxy-monorepo  
+      4. lerna init -i
+      5. cd packages
+      6. django-admin startproject helloworld                    
+      7. cd helloworld && npm helloworld --save
+      8. code .
+   
+
+
+
